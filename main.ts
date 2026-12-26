@@ -4,6 +4,8 @@
 // The last line may have no LF; a trailing LF does not add an extra line.
 // Passing lines are written exactly as read, each followed by one LF.
 // The output file is always written, even when it ends up empty.
+// Reviser check 26 Dec: LF-only split and byte-exact keep re-verified
+// locally against object/array/blank/CRLF/unterminated lines.
 
 import { readdirSync, readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
